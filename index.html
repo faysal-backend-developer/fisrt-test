@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio — developer, designer, and builder.">
+  <meta property="og:title" content="Your Name | Portfolio">
+  <meta property="og:description" content="Developer building thoughtful digital experiences.">
+  <meta property="og:type" content="website">
+  <title>Your Name | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav__logo">Md Faysal</a>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="nav__toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+      </div>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow reveal">Hello, I'm</p>
+        <h1 class="hero__title reveal">Md Faysal</h1>
+        <p class="hero__role reveal">
+          <span class="hero__role-label">I'm a </span>
+          <span class="hero__typed" id="typed-text" aria-live="polite"></span>
+          <span class="hero__cursor" aria-hidden="true">|</span>
+        </p>
+        <p class="hero__subtitle reveal">
+          I build thoughtful digital experiences — from clean interfaces to reliable code.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="assets/resume.pdf" class="btn btn--primary" download>
+            Download Resume
+          </a>
+          <a href="#projects" class="btn btn--ghost">View Projects</a>
+        </div>
+      </div>
+
+      <div class="stats container reveal">
+        <div class="stats__item">
+          <span class="stats__number" data-count="12">0</span>
+          <span class="stats__label">Projects shipped</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-count="3">0</span>
+          <span class="stats__label">Years experience</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__number" data-count="8">0</span>
+          <span class="stats__label">Technologies</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">About</h2>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>
+              I'm a developer passionate about turning ideas into polished, accessible products.
+              I enjoy working across the stack and collaborating with teams to ship work that
+              makes a real difference.
+            </p>
+            <p>
+              When I'm not coding, you'll find me exploring new tools, contributing to open source,
+              or refining side projects that keep my skills sharp.
+            </p>
+          </div>
+          <div class="about__skills reveal">
+            <h3 class="about__skills-title">Skills</h3>
+            <ul class="skills-list">
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>Git &amp; GitHub</li>
+              <li>Responsive Design</li>
+              <li>UI/UX</li>
+              <li>REST APIs</li>
+            </ul>
+
+            <h3 class="about__skills-title about__skills-title--bars">Proficiency</h3>
+            <ul class="skill-bars">
+              <li class="skill-bar">
+                <div class="skill-bar__header">
+                  <span>Frontend</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="90"></div></div>
+              </li>
+              <li class="skill-bar">
+                <div class="skill-bar__header">
+                  <span>Backend</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="75"></div></div>
+              </li>
+              <li class="skill-bar">
+                <div class="skill-bar__header">
+                  <span>UI Design</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="container">
+        <h2 class="section__title reveal">Experience</h2>
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2024 — Present</span>
+              <h3 class="timeline__title">Frontend Developer</h3>
+              <p class="timeline__company">Acme Corp</p>
+              <p class="timeline__desc">
+                Built responsive web apps with React, improved Core Web Vitals by 40%, and
+                collaborated with design on a new component library.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2022 — 2024</span>
+              <h3 class="timeline__title">Junior Developer</h3>
+              <p class="timeline__company">Startup Studio</p>
+              <p class="timeline__desc">
+                Shipped MVPs for early-stage clients, maintained REST APIs in Node.js, and
+                introduced automated testing to the team workflow.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker"></div>
+            <div class="timeline__content">
+              <span class="timeline__date">2021 — 2022</span>
+              <h3 class="timeline__title">Computer Science Intern</h3>
+              <p class="timeline__company">Tech University Lab</p>
+              <p class="timeline__desc">
+                Researched accessibility patterns, contributed to an open-source documentation
+                site, and presented findings at a student conference.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section__title reveal">Projects</h2>
+
+        <div class="projects__filters reveal" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="api">API</button>
+          <button class="filter-btn" data-filter="tool">Tools</button>
+        </div>
+
+        <div class="projects__grid">
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__badge">Web</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Habit Tracker</h3>
+              <p class="project-card__desc">
+                A web app that helps users track goals and build daily habits with a minimal,
+                distraction-free interface.
+              </p>
+              <div class="project-card__tags">
+                <span>React</span>
+                <span>CSS</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="api">
+            <div class="project-card__badge">API</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Analytics Dashboard</h3>
+              <p class="project-card__desc">
+                An API-driven dashboard for visualizing data in real time, built with modern
+                frontend tooling and clean component architecture.
+              </p>
+              <div class="project-card__tags">
+                <span>Node.js</span>
+                <span>Chart.js</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="tool">
+            <div class="project-card__badge">Tools</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Portfolio Template</h3>
+              <p class="project-card__desc">
+                A portfolio template optimized for performance and accessibility, deployed
+                on GitHub Pages with zero backend dependencies.
+              </p>
+              <div class="project-card__tags">
+                <span>HTML</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="web">
+            <div class="project-card__badge">Web</div>
+            <div class="project-card__content">
+              <h3 class="project-card__title">Weather App</h3>
+              <p class="project-card__desc">
+                Location-aware weather forecasts with geolocation, saved cities, and a
+                mobile-first layout built for quick glances.
+              </p>
+              <div class="project-card__tags">
+                <span>JavaScript</span>
+                <span>API</span>
+              </div>
+              <div class="project-card__links">
+                <a href="https://github.com" class="project-card__link" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="#" class="project-card__link" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2 class="section__title reveal">Contact</h2>
+        <p class="contact__intro reveal">
+          Have a question or want to work together? Send me a message and I'll get back to you.
+        </p>
+
+        <div class="contact__layout">
+          <aside class="contact__info reveal">
+            <div class="contact__card">
+              <h3>Email</h3>
+              <p id="contact-email">your.email@example.com</p>
+              <button class="btn btn--ghost btn--sm" id="copy-email" type="button">Copy email</button>
+            </div>
+            <div class="contact__card">
+              <h3>Location</h3>
+              <p>San Francisco, CA</p>
+            </div>
+            <div class="contact__card">
+              <h3>Availability</h3>
+              <p>Open to freelance &amp; full-time roles</p>
+            </div>
+          </aside>
+
+          <form class="contact__form reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Jane Doe">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="jane@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required placeholder="Project inquiry">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__social">
+        <a href="https://github.com" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://twitter.com" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="alert" aria-live="assertive" hidden></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
